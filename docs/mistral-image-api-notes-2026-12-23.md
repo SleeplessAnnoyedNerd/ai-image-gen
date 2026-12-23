@@ -69,12 +69,16 @@ Sources: [Models](https://docs.mistral.ai/models),
 
 ## Status
 
-Not implemented. Recommendation at the time: skip unless there is a concrete reason —
-it adds a backend whose output (whether an image is produced at all) is not under the
-app's control.
+Not implemented and not planned — decided 2026-12-23.
 
-Open question to the maintainer: what should Mistral do that fal, DashScope and
-MiniMax don't?
+The maintainer's reason for considering it: Mistral would only have been one more
+option for when the other providers' credits run out. That case is already covered by
+the local InvokeAI (SD) backend, which costs nothing, and by the other configured
+backends (fal, DashScope, MiniMax, dummy).
+
+Mistral is a weak fallback besides: it is a paid API too (chat tokens plus a per-image
+connector charge), needs its own account and key, and gives no control over size or
+over whether an image is produced at all.
 
 ## Not checked
 
